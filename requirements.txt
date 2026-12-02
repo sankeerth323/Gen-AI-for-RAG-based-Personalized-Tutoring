@@ -9,5 +9,5 @@ sentence-transformers
 pypdf
 python-dotenv
 streamlit-pdf-viewer
-youtube-search-python
+google-api-python-client
 gTTS
