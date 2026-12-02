@@ -35,8 +35,4 @@ An intelligent, multi-modal Retrieval-Augmented Generation (RAG) assistant desig
    YOUTUBE_API_KEY=your_youtube_data_api_key
 
 4. Run the application:
-   streamlit run app.py
-
-## Author
-[Your Name] - [Your University/Institution]
-Implementation Paper: Generative AI for RAG-Based Personalized Learning
+   streamlit run app.pys
