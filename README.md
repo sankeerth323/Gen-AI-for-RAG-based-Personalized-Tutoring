@@ -26,7 +26,7 @@ An intelligent, multi-modal Retrieval-Augmented Generation (RAG) assistant desig
 
 2. Create a virtual environment and install dependencies:
    python -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   On Windows: .venv\Scripts\activate
    pip install -r requirements.txt
 
 3. Set up environment variables:
@@ -35,4 +35,4 @@ An intelligent, multi-modal Retrieval-Augmented Generation (RAG) assistant desig
    YOUTUBE_API_KEY=your_youtube_data_api_key
 
 4. Run the application:
-   streamlit run app.pys
+   streamlit run app.py
