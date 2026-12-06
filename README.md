@@ -21,8 +21,8 @@ An intelligent, multi-modal Retrieval-Augmented Generation (RAG) assistant desig
 ## How to Run Locally
 
 1. Clone the repository:
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-   cd YOUR-REPO-NAME
+   git clone https://github.com/sankeerth323/Gen-AI-for-RAG-based-Personalized-Tutoring.git
+   cd Gen-AI-for-RAG-based-Personalized-Tutoring
 
 2. Create a virtual environment and install dependencies:
    python -m venv .venv
